@@ -1,0 +1,1 @@
+Added Context.dev (`/v1/web/scrape`) as an automatic fallback provider in `lib/web_fetch_keyless.py` when Jina Reader fails or returns an empty body, supporting both keyless requests and optional `CONTEXT_DEV_API_KEY` authentication.
